@@ -1,5 +1,12 @@
 # Deep Learning Assignment 01 — Fashion-MNIST
 
+## Group Members
+
+| Name             | Roll No  |
+| ---------------- | -------- |
+| Taha Saleem      | 23F-0517 |
+| Amna Noor Khan   | 23F-0811 |
+
 ## Overview
 
 This repository contains the complete implementation and experiments for **Deep Learning Assignment 01** using the **Fashion-MNIST** dataset.
